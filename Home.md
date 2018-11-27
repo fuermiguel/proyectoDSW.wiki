@@ -41,3 +41,4 @@ modificamos el archivo composer.json y añadimos la propiedad files a autoload q
 `"files": [
             "app/helpers.php"
         ]`
+* Ahora ejecutamos el comando `composer dump-autoload` que actualiza el archivo _composer.lock_ para añadir las dependencias de **psr-4** y **files** del autoload
