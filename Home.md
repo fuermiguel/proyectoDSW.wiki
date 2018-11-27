@@ -18,5 +18,5 @@
 * Instalamos los paquetes con:<code> composer install </code> dentro de la carpeta **vendor**
 * Instalamos bower via npm (Gestor de paquetes para la web) <code>npm install -g bower</code>
 * Ejecutamos el comando <code>bower init</code> y creamos el archivo **bower.json** con la configuración por defecto
-* creamos un archivo llamado bower.rc dentro de la carpeta vendors con la dirección donde queremos que se instalen los componentes. La nueva dirección será la carpeta public.
+* creamos un archivo llamado **.bowerrc** el el raiz del proyecto con la dirección donde queremos que se instalen los componentes. La nueva dirección será la carpeta public.
 * Ahora ejecutamos el comando: <code>bower install --save bootstrap</code>
