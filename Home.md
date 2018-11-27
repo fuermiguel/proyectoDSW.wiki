@@ -53,5 +53,5 @@ Vamos a puntualizar algunos conceptos:
 * Inyección de dependencias es un método para escribir mejor código.
 * Un container es una herramienta para ayudar con la inyección de dependencias.
 
-creamos un archivo llamado bootstrap en el raiz del proyecto y dentro de el dos archivos llamados config.php y container.php. El primero contendrá la configuracion del php-di y el segundo será el container en sí.
+Creamos un archivo llamado bootstrap en el raiz del proyecto y dentro de el dos archivos llamados config.php y container.php. El primero contendrá la configuracion del php-di y el segundo carga todos los componentes de la carpeta vendor que instalamos con el _composer.json_.
 
