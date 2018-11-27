@@ -31,4 +31,5 @@
     },
 </pre>
 
-**psr-4** describe las especificaciones de autocarga de archivos desde un path especificado.
+<p>**psr-4** describe las especificaciones de autocarga de archivos desde un path especificado.
+Creamos un namespace que va a partir del app de nuestro proyecto.</p>
