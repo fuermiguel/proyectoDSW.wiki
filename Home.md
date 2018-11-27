@@ -47,9 +47,9 @@ Nota:El comando dump-autoload actualiza la información del cargador automático
 
 # Contenedor
 
-<p>Utilizaremos el módulo php-di, que es un contenedor de injección de dependencias</p>
-<p>Vamos a puntualizar algunos conceptos</p>
-<p>Injección de dependencias y containers de inyección de dependencias, no es lo mismo.</p>
-* Inyección de dependencias es un método para escribir mejor código
-* Un container es una herramienta para ayudar con la inyección de dependencias
+Utilizaremos el módulo php-di, que es un contenedor de injección de dependencias.
+Vamos a puntualizar algunos conceptos:
+* Injección de dependencias y containers de inyección de dependencias, no es lo mismo.</p>
+* Inyección de dependencias es un método para escribir mejor código.
+* Un container es una herramienta para ayudar con la inyección de dependencias.
 
