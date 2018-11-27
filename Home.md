@@ -1,6 +1,6 @@
 # Proyecto de contruccion de un framework MVC en PHP.
 
-## Extensiones necesarias, utilizando composer
+## Extensiones necesarias, utilizando composer(gestor de paquetes para php)
 <pre>
   "require": {
         "php-di/php-di": "^6.0",
@@ -14,3 +14,6 @@
         "respect/validation": "^1.1"
     }
 </pre>
+
+instalamos los paquetes con:<code> composer install </code>
+instalamos bower via npm (Gestor de paquetes para la web) <code>npm install -g bower</code>
