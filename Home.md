@@ -22,3 +22,13 @@
 * Ahora ejecutamos el comando: <code>bower install --save bootstrap</code>
 
 # Autocarga de clases
+* Añadimos al archivo composer.json el siguiente apartado:
+<pre>
+ "autoload": {
+        "psr-4": {
+            "Application\\": "app/"
+        }
+    },
+</pre>
+
+**psr-4** describe las especificaciones de autocarga de archivos desde un path especificado.
