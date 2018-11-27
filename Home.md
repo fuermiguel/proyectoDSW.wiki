@@ -15,5 +15,6 @@
     }
 </pre>
 
-* instalamos los paquetes con:<code> composer install </code>
-* instalamos bower via npm (Gestor de paquetes para la web) <code>npm install -g bower</code>
+* Instalamos los paquetes con:<code> composer install </code> dentro de la carpeta **vendor**
+* Instalamos bower via npm (Gestor de paquetes para la web) <code>npm install -g bower</code>
+* Ejecutamos el comando bower init y creamos el archivo **bower.json** con la configuración por defecto
