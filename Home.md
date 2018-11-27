@@ -15,5 +15,5 @@
     }
 </pre>
 
-instalamos los paquetes con:<code> composer install </code>
-instalamos bower via npm (Gestor de paquetes para la web) <code>npm install -g bower</code>
+* instalamos los paquetes con:<code> composer install </code>
+* instalamos bower via npm (Gestor de paquetes para la web) <code>npm install -g bower</code>
