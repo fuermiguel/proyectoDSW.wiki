@@ -32,4 +32,4 @@
 </pre>
 
 **psr-4** <p>describe las especificaciones de autocarga de archivos desde un path especificado.
-Creamos un namespace que va a partir del app de nuestro proyecto.</p>
+Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto.</p>
