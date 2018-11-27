@@ -36,7 +36,7 @@ Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto.</p>
 
 Creamos la carpeta app y dentro de ella un archivo llamado helpers.php
 
-modificamos el archivo composer.json y añadimos la propiedad files a autoload.
+modificamos el archivo composer.json y añadimos la propiedad files a autoload que permitirá cargar archivos que no sean clases.
 
 `"files": [
             "app/helpers.php"
