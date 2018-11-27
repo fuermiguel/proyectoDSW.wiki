@@ -33,3 +33,11 @@
 
 **psr-4** <p>describe las especificaciones de autocarga de archivos desde un path especificado.
 Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto.</p>
+
+Creamos la carpeta app y dentro de ella un archivo llamado helpers.php
+
+modificamos el archivo composer.json y añadimos la propiedad files a autoload.
+
+`"files": [
+            "app/helpers.php"
+        ]`
