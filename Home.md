@@ -55,3 +55,8 @@ Vamos a puntualizar algunos conceptos:
 
 Creamos un archivo llamado bootstrap en el raiz del proyecto y dentro dos archivos llamados config.php y container.php. El primero contendrá la configuracion del php-di y el segundo carga todos los componentes de la carpeta vendor que instalamos con el _composer.json_(entre ellos php-di) y crea el container.
 
+# Sistemas de rutas
+Creamos una carpeta en el raiz del proyecto llamada routes, donde vamos a crear un archivo llamado web.js que manejará la gestión de rutas de la aplicación.
+Para estos menesteres vamos a usar la libreria **FastRoute** (https://github.com/nikic/FastRoute), que nos proporciona una implementación de expresiones regulares basdas en rutas.
+https://github.com/nikic/FastRoute
+
