@@ -68,8 +68,8 @@ Creamos una carpeta en `app/` llamada _controllers_ y dentro de ella creamos el 
 contiene archivos con funciones que nos ayudan a reducir código en el resto de la aplicación ya que encapsulan código repetitivo. No son librerias, sino pequeñas funciones de utilidades.
 
 Un ejemplo:
-` function base_apth(string $path): string {
-        return __DIR__ . '/..//' . ($path ? DIRECTORY_SEPARATOR . $path : $path);
-    }`
+<code> function base_apth(string $path): string {`
+        `return __DIR__ . '/..//' . ($path ? DIRECTORY_SEPARATOR . $path : $path);`
+    `}</code>
 En este ejemplo vemos una función que maneja el movernos por los directorio de la aplicación y es muy usada a lo largo de la aplicación en diferentes archivos.
 
