@@ -57,6 +57,10 @@ Creamos un archivo llamado bootstrap en el raiz del proyecto y dentro dos archiv
 
 # Sistemas de rutas
 Creamos una carpeta en el raiz del proyecto llamada routes, donde vamos a crear un archivo llamado web.js que manejará la gestión de rutas de la aplicación.
-Para estos menesteres vamos a usar la libreria **FastRoute** (https://github.com/nikic/FastRoute), que nos proporciona una implementación de expresiones regulares basdas en rutas.
-https://github.com/nikic/FastRoute
+Para estos menesteres vamos a usar la libreria **FastRoute** (https://github.com/nikic/FastRoute), que nos proporciona una implementación de expresiones regulares basadas en rutas.
+
+# Controladores
+Son los que manejan las solicitudes HTTP a una ruta determinada.
+Creamos una carpeta en `app/` llamada _controllers_ i dentro de ella creamos el primer controlador llamado _HomeController.php_ (Este controlador manejará las solicitudes get al home de la aplicación).
+
 
