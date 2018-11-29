@@ -61,6 +61,6 @@ Para estos menesteres vamos a usar la libreria **FastRoute** (https://github.com
 
 # Controladores
 Son los que manejan las solicitudes HTTP a una ruta determinada.
-Creamos una carpeta en `app/` llamada _controllers_ i dentro de ella creamos el primer controlador llamado _HomeController.php_ (Este controlador manejará las solicitudes get al home de la aplicación).
+Creamos una carpeta en `app/` llamada _controllers_ y dentro de ella creamos el primer controlador llamado _HomeController.php_ (Este controlador manejará las solicitudes GET al home de la aplicación).
 
 
