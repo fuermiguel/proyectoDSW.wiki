@@ -75,3 +75,10 @@ Un ejemplo:
 </pre>
 En este ejemplo vemos una función que maneja el movernos por los directorio de la aplicación y es muy usada a lo largo de la aplicación en diferentes archivos.
 
+# Ejecutar el servidor PHP
+
+Ejecutamos en el directorio del proyecto el siguiente comando:
+` php -S localhost:5000 -t=public`
+
+Indicamos el número de puerto y el directorio de entrada
+
