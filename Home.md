@@ -64,4 +64,12 @@ Para estos menesteres vamos a usar la libreria **FastRoute** (https://github.com
 Son los que manejan las solicitudes HTTP a una ruta determinada.
 Creamos una carpeta en `app/` llamada _controllers_ y dentro de ella creamos el primer controlador llamado _HomeController.php_ (Este controlador manejará las solicitudes GET al home de la aplicación).
 
+# Helpers
+contiene archivos con funciones que nos ayudan a reducir código en el resto de la aplicación ya que encapsulan código repetitivo. No son librerias, sino pequeñas funciones de utilidades.
+
+Un ejemplo:
+` function base_apth(string $path): string {
+        return __DIR__ . '/..//' . ($path ? DIRECTORY_SEPARATOR . $path : $path);
+    }`
+En este ejemplo vemos una función que maneja el movernos por los directorio de la aplicación y es muy usada a lo largo de la aplicación en diferentes archivos.
 
