@@ -32,7 +32,8 @@
 </pre>
 
 **psr-4** Describe las especificaciones de autocarga de archivos desde un path especificado.
-  Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto, para que a la hora de cargar archivos no haya conflicto entre los creados por nosotros y los que existan en librerias ya creadas por otros.
+
+Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto, para que a la hora de cargar archivos no haya conflicto entre los creados por nosotros y los que existan en librerias ya creadas por otros.
 
 Creamos la carpeta app y dentro de ella un archivo llamado helpers.php
 
