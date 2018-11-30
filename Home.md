@@ -125,6 +125,12 @@ Si todo va correctamente se nos crea en la base de datos dos tablas una la de us
 
 Este otro comando se puede usar para revertir la migración:`php vendor\robmorgan\phinx\bin\phinx rollback -e development` 
 
+# Seed
+
+Módulo utilizado para insertar información de prueba en la base de datos.
+
+Instalamos el módulo ejecutando el comando: `composer require fzaninotto/faker`
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
