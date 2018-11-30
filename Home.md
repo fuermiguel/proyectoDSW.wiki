@@ -87,3 +87,9 @@ Ejecutamos en el directorio del proyecto el siguiente comando:
 
 Indicamos el número de puerto y el directorio de entrada
 
+# Preguntas
+<pre>
+` HomeController::class =>function() {//¿¿Estoy creando una función constructora estatica??
+        return new HomeController;
+    }`
+</pre>
