@@ -105,6 +105,20 @@ Generamos la siguiente estructuras de carpetas en el raiz del proyecto. `_databa
 
 Ahora ejecutamos el comando: `php vendor\robmorgan\phinx\bin\phinx create CreateUsersTable ` y se nos genera un archivo con una _function change()_ donde podremos el código para generar la tabla en nuestra migración.
 
+<pre>
+` public function change()
+    {
+        $users = $this->table('users');
+        $users->addColumn('name','string',['limit' => 80]);
+        $users->addColumn('email','string',['limit' => 80]);
+        $users->addColumn('password','string',['limit' => 100]);
+        $users->addColumn('create_at','datetime');
+        $users->addColumn('update_at','datetime',['null' => true]);
+        $users->create();
+      
+    }`
+</pre>
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
