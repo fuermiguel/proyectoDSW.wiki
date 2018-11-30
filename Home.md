@@ -82,7 +82,7 @@ En este ejemplo vemos una función que maneja el movernos por los directorio de 
 
 # Sistema de migraciones Phinx
 
-Ejecutamos el siguiente comando: 'vendor\robmorgan\phinx\bin\phinx init' y se crea un archivo de configuración _phinx.yml_ para las migraciones.
+Ejecutamos el siguiente comando: 'vendor\robmorgan\phinx\bin\phinx init' y se crea un archivo de configuración _phinx.yml_ para las migraciones. https://book.cakephp.org/3.0/en/phinx.html
 
 El formato del archivo de configuracion es: **YAML**, formato de serialización de datos legible por humanos inspirado en lenguajes como XML, C, Python, Perl,
 
