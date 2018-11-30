@@ -131,6 +131,8 @@ Módulo utilizado para insertar información de prueba en la base de datos.
 
 Instalamos el módulo ejecutando el comando: `composer require fzaninotto/faker`
 
+Creamos la carpeta _seeds_ dentro de la carpeta _database_ tal como teníamos indcado en el archivo de configuración _phinx.yml_ del apartado anterior.
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
