@@ -119,9 +119,11 @@ Ahora ejecutamos el comando: `php vendor\robmorgan\phinx\bin\phinx create Create
     }</code>
 </pre>
 
-Ahora llega el turno de la migración y lo realizamos con el siguiente comando: `php vendor\robmorgan\phinx\bin\phinx migrate -e development`
+Ahora llega el turno de la migración y lo realizamos con el siguiente comando: `php vendor\robmorgan\phinx\bin\phinx migrate -e development` (-e de environments) 
 
 Si todo va correctamente se nos crea en la base de datos dos tablas una la de users tal como la definimos y otra con información de las migraciones _phinxlog_ . 
+
+Este otro comando se puede usar para revertir la migración:`php vendor\robmorgan\phinx\bin\phinx rolleback -e development` 
 
 # Ejecutar el servidor PHP
 
