@@ -86,6 +86,21 @@ Ejecutamos el siguiente comando: 'vendor\robmorgan\phinx\bin\phinx init' y se cr
 
 El formato del archivo de configuracion es: **YAML**, formato de serialización de datos legible por humanos inspirado en lenguajes como XML, C, Python, Perl, https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html
 
+En el archivo nosotros vamos a configurar el enviroments 'development'. Esto es para el acceso a la base de datos
+<pre>
+
+'  default_database: development
+   development:
+        adapter: mysql
+        host: 127.0.0.1
+        name: 'framework-php-di'
+        user: root
+        pass: ''
+        port: 3306
+        charset: utf8
+'
+</pre>
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
