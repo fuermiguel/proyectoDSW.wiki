@@ -123,7 +123,7 @@ Ahora llega el turno de la migración y lo realizamos con el siguiente comando: 
 
 Si todo va correctamente se nos crea en la base de datos dos tablas una la de users tal como la definimos y otra con información de las migraciones _phinxlog_ . 
 
-Este otro comando se puede usar para revertir la migración:`php vendor\robmorgan\phinx\bin\phinx rolleback -e development` 
+Este otro comando se puede usar para revertir la migración:`php vendor\robmorgan\phinx\bin\phinx rollback -e development` 
 
 # Ejecutar el servidor PHP
 
