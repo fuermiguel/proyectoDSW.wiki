@@ -149,7 +149,7 @@ ejempo de run()
                 'create_at' => date('Y-m-d H:i:s'),
             ];
         }
-        $this->insert('user', $data);
+        $this->insert('users', $data);
     }
 </pre>
 
