@@ -80,6 +80,12 @@ Un ejemplo:
 </pre>
 En este ejemplo vemos una función que maneja el movernos por los directorio de la aplicación y es muy usada a lo largo de la aplicación en diferentes archivos.
 
+# Sistema de migraciones Phinx
+
+Ejecutamos el siguiente comando: 'vendor\robmorgan\phinx\bin\phinx init' y se crea un archivo de configuración _phinx.yml_ para las migraciones.
+
+El formato del archivo de configuracion es: **YAML**, formato de serialización de datos legible por humanos inspirado en lenguajes como XML, C, Python, Perl,
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
