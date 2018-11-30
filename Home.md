@@ -127,11 +127,33 @@ Este otro comando se puede usar para revertir la migración:`php vendor\robmorga
 
 # Seed
 
-Módulo utilizado para insertar información de prueba en la base de datos.
+Módulo utilizado para insertar información de prueba en la base de datos.http://docs.phinx.org/en/latest/
 
 Instalamos el módulo ejecutando el comando: `composer require fzaninotto/faker`
 
 Creamos la carpeta _seeds_ dentro de la carpeta _database_ tal como teníamos indcado en el archivo de configuración _phinx.yml_ del apartado anterior.
+
+Si ejecutamos el comando: `php vendor\robmorgan\phinx\bin\phinx seed:create Userseeder` , crearemos el archivo donde pondremos el código que genera los datos para la tabla users.
+
+ejempo de run()
+<pre>
+ public function run()
+    {
+        $faker = Faker\Factory::create();
+        $data = [];
+        for($i = 0; $i < 10; $i++){
+            $data[] = [
+                'name'      => $faker->name,
+                'email'     => $faker->email,
+                'password'  => sha1($faker->password),
+                'create_at' => date('Y-m-d H:i:s'),
+            ];
+        }
+        $this->insert('user', $data);
+    }
+</pre>
+
+Una vez creado el código para la función run() ejecutamos el comando: `php vendor\robmorgan\phinx\bin\phinx seed:run -e development` y se generan los datos automaticamente.
 
 # Ejecutar el servidor PHP
 
