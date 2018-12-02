@@ -262,6 +262,7 @@ https://diego.com.es/introduccion-a-doctrine-orm
 
 # Twig, motor de plantillas
 
+Creamos un archivo en la carpeta Providers llamado _View.php_  . Lo colocamos en Providers porque la igual que Doctrine nos proporciona acceso a la  base de datos, View.php nos proporciona las plantillas visuales de la aplicación.
 
 # Ejecutar el servidor PHP
 
