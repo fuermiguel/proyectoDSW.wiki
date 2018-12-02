@@ -250,6 +250,13 @@ class User {
 
 como las variables son protegidas tenemos que acceder a ellas desde getters y setters. Para ello creamos una clase abstracta Entity de donde heredan las Entities. Este archivo(_Entity.php_) está situado el la misma carpeta que las entidades. 
 
+Por último dsde HomeController podemos acceder a la base de datos(la que sea) de una manera sencilla. 
+<pre>
+ public function index(){
+        $user = $this->doctrine->em->getRepository(User::class)->find(1);
+    }
+</pre>
+
 https://www.doctrine-project.org/projects/orm.html
 https://diego.com.es/introduccion-a-doctrine-orm
 
