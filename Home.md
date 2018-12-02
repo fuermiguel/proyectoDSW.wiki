@@ -168,6 +168,10 @@ Por último lo inyectamos en el homeController y tenemos disponible el acceso a 
 
 Continuamos desarrollando el _doctrine.php_
 
+## modelos y entidades
+
+sadf
+
 
 https://www.doctrine-project.org/projects/orm.html
 https://diego.com.es/introduccion-a-doctrine-orm
