@@ -260,6 +260,9 @@ Por último dsde HomeController podemos acceder a la base de datos(la que sea) d
 https://www.doctrine-project.org/projects/orm.html
 https://diego.com.es/introduccion-a-doctrine-orm
 
+# Twig, motor de plantillas
+
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
