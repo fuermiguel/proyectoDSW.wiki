@@ -248,7 +248,7 @@ class User {
 }
 </pre>
 
-
+como las variables son protegidas tenemos que acceder a ellas desde getters y setters. Para ello cramos una clase abstracta Entity de donde heredan las Entities. Este archivo está situado el la misma carpeta que las entidades. _Entity.php_
 https://www.doctrine-project.org/projects/orm.html
 https://diego.com.es/introduccion-a-doctrine-orm
 
