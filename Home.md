@@ -168,9 +168,85 @@ Por último lo inyectamos en el homeController y tenemos disponible el acceso a 
 
 Continuamos desarrollando el _doctrine.php_
 
-## modelos y entidades
+## Modelos, Entidades y Anotaciones
+Creamos la siguiente estructura de archivos _app\Models\Entities_ Y dentro de ella añadimos los archivos que representan las entidades que vamos a usar en el proyecto.
 
-sadf
+**Las anotaciones** de doctrine son un mecanismo potente que permite desde indicar en nuestras entidades los tipos de campo y datos de validación de los mismos hasta "anotar" información sobre el nombre de qué tabla se generará para la entidad o el repositorio que queremos enlazar a la misma. Pudiendo crear nuestras propias anotaciones adaptadas a la lógica de negocio que necesitemos. 
+
+Ejemplo:
+
+<pre>
+namespace Application\Models\Entities;
+
+use Doctrine\ORM\Mapping as ORM; //Uso un alias para las anotaciones
+use Symfony\Component\Validator\Constraints as Assert; //Para las validaciones
+//Usamos el sistema de notaciones que ya habíamos configurado en Doctrine.php
+
+/**
+ * @ORM\Entity
+ * @ORM\Table(name="users)
+ */
+class User {
+    /**
+    * @ORM\Id
+    * @ORM\Column(type="integer")
+    * @ORM\GeneratedValue(strategy="IDENTITY")
+    * @var
+    */
+    protected $id;
+
+    /**
+     * @ORM\Column(type="string")
+     * @Assert\NotBlank(
+     *  message="El nombre no puede estar vacío"
+     * )
+     * @Assert\Length(
+     *  min="2"
+     *  miMenssage="El nombre debe tener al menos dos caracteres"7
+     * )
+     */
+    protected $name;
+
+    /**
+     * @ORM\Column(type="string")
+     * @Assert\NotBlank(
+     *  message="El correo electrónico es requerido"
+     * )
+     * @Assert\Email(
+     *  message="El correo electrónico no es válido"
+     * )
+     */
+
+    protected $email;
+
+     /**
+     * @ORM\Column(type="string")
+     * @Assert\NotBlank(
+     *  message="El password no puede estar vacío"
+     * )
+     * @Assert\Length(
+     *  min="6"
+     *  miMenssage="El password debe tener al menos seis caracteres"7
+     * )
+     */
+    protected $password;
+
+    /**
+     * @ORM\Column(type="datetime")
+     */
+    protected $created_at;
+
+    /**
+     * @ORM\Column(type="datetime")
+     */
+    protected $updated_at;
+
+    public function __construct(){
+        $this->created_at = new \DateTime(now);
+    }
+
+}
+</pre>
 
 
 https://www.doctrine-project.org/projects/orm.html
