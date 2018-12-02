@@ -155,6 +155,23 @@ ejempo de run()
 
 Una vez creado el código para la función run() ejecutamos el comando: `php vendor\robmorgan\phinx\bin\phinx seed:run -e development` y se generan los datos automaticamente.
 
+# Doctrine (ORM)
+
+Un ORM (Object Relational Mapping) es una técnica de programación que convierte datos entre sistemas de tipos de un lenguaje de programación orientado a objetos y una base de datos relacional. El resultado es una base de datos orientada a objetos que puede usarse desde el lenguaje de programación utilizado: las clases son tablas de la base de datos y los objetos son registros. Así resulta más fácil crear y manipular tablas y datos.
+https://www.doctrine-project.org/projects/doctrine-orm/en/latest/
+
+En nuestro proyecto la configuración de archivos que utiliza para funcionar consiste en: _app/Providers/Doctrine.php_ , Este archivo se encarga de la comunicación con la base de datos mapeada.
+El el constructor cargamos la configuración que va a cogerla a _app/Config/database.ini
+
+Ahora incluimos en el array asociativo del archivo de configuración del container(bootstrap/config.php) una función que devuelve una instancia del Doctrine con la configuración de la base de datos. 
+Por último lo inyectamos en el homeController y tenemos disponible el acceso a la base de datos para la aplicación.
+
+Continuamos desarrollando el _doctrine.php_
+
+
+https://www.doctrine-project.org/projects/orm.html
+https://diego.com.es/introduccion-a-doctrine-orm
+
 # Ejecutar el servidor PHP
 
 Ejecutamos en el directorio del proyecto el siguiente comando:
