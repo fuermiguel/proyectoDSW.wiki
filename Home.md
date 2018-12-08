@@ -41,6 +41,8 @@ https://bower.io/ , https://www.arsys.es/blog/programacion/bower-desarrolladores
 
 Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto, para que a la hora de cargar archivos no haya conflicto entre los creados por nosotros y los que existan en librerias ya creadas por otros.
 
+https://www.php-fig.org/psr/psr-4/
+
 Creamos la carpeta app y dentro de ella un archivo llamado helpers.php
 
 modificamos el archivo composer.json y añadimos la propiedad files a autoload que permitirá cargar archivos que no sean clases.
