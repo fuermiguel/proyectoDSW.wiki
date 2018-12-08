@@ -1,5 +1,8 @@
 # Proyecto de contruccion de un framework MVC en PHP.
 <code>composer init</code>
+
+https://getcomposer.org/
+
 ## Extensiones necesarias, utilizando composer(gestor de paquetes para php)
 <pre>
   "require": {
