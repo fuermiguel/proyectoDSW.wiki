@@ -45,6 +45,8 @@ Creamos un _Namespace_ que va a partir del _app_ de nuestro proyecto, para que a
 
 https://www.php-fig.org/psr/psr-4/
 
+https://librosweb.es/libro/composer/capitulo-2/cargando-clases-de-forma-automatica.html
+
 Creamos la carpeta app y dentro de ella un archivo llamado helpers.php
 
 modificamos el archivo composer.json y añadimos la propiedad files a autoload que permitirá cargar archivos que no sean clases.
