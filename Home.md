@@ -176,7 +176,7 @@ Una vez creado el código para la función run() ejecutamos el comando: `php ven
 
 # Doctrine (ORM)
 
-Un ORM (Object Relational Mapping) es una técnica de programación que convierte datos entre sistemas de tipos de un lenguaje de programación orientado a objetos y una base de datos relacional. El resultado es una base de datos orientada a objetos que puede usarse desde el lenguaje de programación utilizado: las clases son tablas de la base de datos y los objetos son registros. Así resulta más fácil crear y manipular tablas y datos.
+Un ORM (Object Relational Mapping) es una técnica de programación que convierte datos entre sistemas de tipos, entre un lenguaje de programación orientado a objetos y una base de datos relacional. El resultado es una base de datos orientada a objetos que puede usarse desde el lenguaje de programación utilizado: las clases son tablas de la base de datos y los objetos son registros. Así resulta más fácil crear y manipular tablas y datos.
 https://www.doctrine-project.org/projects/doctrine-orm/en/latest/
 
 En nuestro proyecto la configuración de archivos que utiliza para funcionar consiste en: _app/Providers/Doctrine.php_ , Este archivo se encarga de la comunicación con la base de datos mapeada.
