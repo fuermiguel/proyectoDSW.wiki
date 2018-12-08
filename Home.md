@@ -146,7 +146,7 @@ Este otro comando se puede usar para revertir la migración:`php vendor\robmorga
 
 # Seed
 
-Módulo utilizado para insertar información de prueba en la base de datos.http://docs.phinx.org/en/latest/
+Módulo utilizado para insertar información de prueba en la base de datos.(https://github.com/fzaninotto/Faker)
 
 Instalamos el módulo ejecutando el comando: `composer require fzaninotto/faker`
 
