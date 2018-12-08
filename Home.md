@@ -180,7 +180,7 @@ Un ORM (Object Relational Mapping) es una técnica de programación que conviert
 https://www.doctrine-project.org/projects/doctrine-orm/en/latest/
 
 En nuestro proyecto la configuración de archivos que utiliza para funcionar consiste en: _app/Providers/Doctrine.php_ , Este archivo se encarga de la comunicación con la base de datos mapeada.
-El el constructor cargamos la configuración que va a cogerla a _app/Config/database.ini
+El el constructor cargamos la configuración que va a cogerla a _app/Config/database.ini_
 
 Ahora incluimos en el array asociativo del archivo de configuración del container(bootstrap/config.php) una función que devuelve una instancia del Doctrine con la configuración de la base de datos. 
 Por último lo inyectamos en el homeController y tenemos disponible el acceso a la base de datos para la aplicación.
