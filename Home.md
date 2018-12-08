@@ -118,7 +118,7 @@ En el archivo nosotros vamos a configurar el enviroments 'development'. Esto es 
 '
 </pre>
 
-Generamos la siguiente estructuras de carpetas en el raiz del proyecto. `_database/migrations_` Es donde se guardarán los archivos relacionados con la migración.
+Generamos la siguiente estructuras de carpetas en el raiz del proyecto. `database/migrations` Es donde se guardarán los archivos relacionados con la migración.
 
 Ahora ejecutamos el comando: `php vendor\robmorgan\phinx\bin\phinx create CreateUsersTable ` y se nos genera un archivo con una _function change()_ donde podremos el código para generar la tabla en nuestra migración.
 
