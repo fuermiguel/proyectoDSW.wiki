@@ -99,7 +99,7 @@ En este ejemplo vemos una función que maneja el movernos por los directorio de 
 
 # Sistema de migraciones Phinx
 
-https://www.uno-de-piera.com/migraciones-seeds-phinx-php/
+Las migraciones nos sirven para tener un control de versiones de nuestra base de datos(https://www.uno-de-piera.com/migraciones-seeds-phinx-php/)
 
 Ejecutamos el siguiente comando: 'vendor\robmorgan\phinx\bin\phinx init' y se crea un archivo de configuración _phinx.yml_ para las migraciones. https://book.cakephp.org/3.0/en/phinx.html
 
