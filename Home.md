@@ -78,7 +78,7 @@ http://php-di.org/doc/getting-started.html
 **Conclusión**: El container nos permite mantener una mayor separación entre las clases. Ya que una clase que necesite a otra no la incluyo en el código, sino que el contenedor se encarga de inyectarla.
 
 # Sistemas de rutas
-Creamos una carpeta en el raiz del proyecto llamada routes, donde vamos a crear un archivo llamado web.js que manejará la gestión de rutas de la aplicación.
+Creamos una carpeta en el raiz del proyecto llamada routes, donde vamos a crear un archivo llamado web.php que manejará la gestión de rutas de la aplicación.
 Para estos menesteres vamos a usar la libreria **FastRoute** (https://github.com/nikic/FastRoute), que nos proporciona una implementación de expresiones regulares basadas en rutas.
 
 
