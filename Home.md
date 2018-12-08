@@ -3,6 +3,8 @@
 
 https://getcomposer.org/
 
+https://librosweb.es/libro/composer/capitulo-2/el-archivo-composerlock.html
+
 ## Extensiones necesarias, utilizando composer(gestor de paquetes para php)
 <pre>
   "require": {
