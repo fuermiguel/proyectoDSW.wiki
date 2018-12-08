@@ -282,11 +282,11 @@ https://diego.com.es/introduccion-a-doctrine-orm
 
 https://twig.symfony.com/doc/2.x/
 
-Creamos un archivo en la carpeta Providers llamado _View.php_  . Lo colocamos en Providers porque la igual que Doctrine nos proporciona acceso a la  base de datos, View.php nos proporciona las plantillas visuales de la aplicación.
+Creamos un archivo en la carpeta Providers llamado _View.php_  . Lo colocamos en Providers porque al igual que Doctrine nos proporciona acceso a la  base de datos, View.php nos proporciona las plantillas visuales de la aplicación.
 
-A parte de las carpetas y archivos ya creados, habrá que crear una carpeta resources que contendrá las vistas y otra llamada Utils donde ponderomos un archivo llamado _TwigFunctions.php_ que contendrá funciones que nos hrán falta para el uso de los templates de Twig.
+A parte de las carpetas y archivos ya creados, habrá que crear una carpeta resources que contendrá las vistas y otra llamada Utils donde pondremos un archivo llamado _TwigFunctions.php_ que contendrá funciones que nos harán falta para el uso de los templates de Twig.
 
-La clase View la acrgo en el container en el archivo Bootstrap/config.php como ya hicimos antes con Doctrine. Esta clase contiene el método render que utilizaremos para renderizar las vistas.
+La clase View la cargo en el container en el archivo Bootstrap/config.php como ya hicimos antes con Doctrine. Esta clase contiene el método render que utilizaremos para renderizar las vistas.
 
 # Ejecutar el servidor PHP
 
@@ -294,10 +294,3 @@ Ejecutamos en el directorio del proyecto el siguiente comando:
 ` php -S localhost:5000 -t=public`
 
 Indicamos el número de puerto y el directorio de entrada
-
-# Preguntas
-<pre>
-` HomeController::class =>function() {//¿¿Estoy creando una función constructora estatica??
-        return new HomeController;
-    }`
-</pre>
