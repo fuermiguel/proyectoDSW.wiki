@@ -90,7 +90,7 @@ contiene archivos con funciones que nos ayudan a reducir código en el resto de 
 
 Un ejemplo:
 <pre>
-<code> function base_apth(string $path): string {`
+<code> function base_path(string $path): string {`
         `return __DIR__ . '/..//' . ($path ? DIRECTORY_SEPARATOR . $path : $path);`
     `}</code>
 </pre>
