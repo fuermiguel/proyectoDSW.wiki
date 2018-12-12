@@ -57,11 +57,10 @@ modificamos el archivo composer.json y añadimos la propiedad files a autoload q
 
 **Importante!!!!!**
 
-* Ahora ejecutamos el comando `composer dump-autoload` que actualiza el archivo _composer.lock_ para añadir las dependencias de **psr-4** y **files** del autoload
+* Después de añadir la opción autoload, hay que ejecutar de nuevo el comando dump-autoload para que se regenere el archivo vendor/autoload.php.
 
 https://librosweb.es/libro/composer/capitulo-2/el-archivo-composerlock.html
 
-**Nota:** El comando dump-autoload actualiza la información del cargador automático de clases. Este comando es útil cuando añades nuevas clases y no quieres ejecutar el comando install o update.
 
 # Contenedor
 
